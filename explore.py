@@ -1,6 +1,6 @@
 """
-Self Relfection Questions:
-1. A boolean filter creates a True/False check for each row based on a condition and uses that  to keep only the rows where the condition equals to True.
+Self Reflection Questions:
+1. A boolean filter creates a True/False check for each row based on a condition and uses that to keep only the rows where the condition evaluates to True.
 
 2. df["revenue"] returns a 1D pandas Series, whereas df[["revenue"]] returns a 2D DataFrame. This matters when a method or operation expects a DataFrame versus Series-specific behavior.
 
@@ -9,7 +9,7 @@ Self Relfection Questions:
 
 import pandas as pd
 
-# Exercise 1: 
+# Exercise 1:
 df = pd.read_csv("data/retail_sales.csv")
 print("=== Exercise 1: head, shape, columns, dtypes ===")
 print(df.head())
@@ -17,7 +17,7 @@ print("Shape:", df.shape)
 print("Columns:", df.columns.tolist())
 print("Dtypes:\n", df.dtypes)
 
-# Exercise 2: 
+# Exercise 2:
 south = df[df["region"] == "South"]
 print("\n=== Exercise 2: South rows count and head ===")
 print("South count:", len(south))
@@ -40,7 +40,7 @@ print("\n=== Exercise 5: New per_unit column and mean ===")
 print(df.head())
 print("Mean per-unit price:", df["per_unit"].mean())
 
-# Exercise 6: 
+# Exercise 6:
 print("\n=== Exercise 6: Region unique values and value counts ===")
 print("Unique regions:", df["region"].unique())
 print("Region value counts:\n", df["region"].value_counts())
